@@ -303,15 +303,13 @@ formatting.
 ```bash
 pnpm install        # install dependencies
 pnpm test           # run the test suite (valibot + zod)
-pnpm run typecheck  # type-check with tsc
-pnpm run lint       # lint with oxlint (type-aware)
+pnpm run lint       # lint and type-check with oxlint (type-aware)
 pnpm run format     # format with oxfmt
-pnpm run check      # format:check + lint + typecheck + test
+pnpm run check      # format:check + lint + test
 pnpm run build      # build with tsdown
 ```
 
-See [`CLAUDE.md`](./CLAUDE.md) for detailed development guidelines and schema
-patterns.
+See [`AGENTS.md`](./AGENTS.md) for development guidelines and schema patterns.
 
 ## License (MIT)
 
